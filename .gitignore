@@ -1,0 +1,24 @@
+# Secrets & Environment
+.env
+**/.env
+
+# Python
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Java / Maven
+target/
+**/target/
+*.jar
+*.war
+
+# IDEs & OS
+.idea/
+**/.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
